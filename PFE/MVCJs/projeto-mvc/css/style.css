@@ -1,0 +1,170 @@
+@import url('https://fonts.googleapis.com/css2?family=Sora:wght@100..800&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Sora', sans-serif;
+}
+
+body {
+  background-color: #f0f0f0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  text-align: center;
+}
+
+h1, p {
+  margin: 20px 0;
+}
+
+header {
+  background-color: #2d1a70;
+  color: #fff;
+  padding: 20px;
+  width: 100%;
+  text-align: center;
+  position: fixed;
+  top: 0;
+}
+
+footer {
+  background-color: #2d1a70;
+  color: #fff;
+  padding: 10px;
+  text-align: center;
+  position: fixed;
+  width: 100%;
+  bottom: 0;
+}
+
+input {
+  padding: 10px 20px;
+  min-width: 400px;
+  margin-top: 10px;
+  border: 1px solid #ccc;
+  border-radius: 20px;
+}
+
+input:focus {
+  outline: none;
+  border-color: #2d1a70;
+}
+
+hr {
+  margin: 20px 0;
+  border: none;
+  border-top: 1px solid #ccc;
+  width: 95%;
+}
+
+button {
+  padding: 10px 20px;
+  margin-top: 10px;
+  border: none;
+  width: 400px;
+  border-radius: 20px;
+  background-color: #2d1a70;
+  color: #fff;
+  cursor: pointer;
+  transition: .5s ease;
+}
+
+button:hover {
+  background-color: #4b3a9e;
+}
+
+.container {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  border: solid 3px #cccccc60;
+  transition: .5s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.container:hover {
+  border-color: #2d1a70;
+  transform: scale(1.01);
+}
+
+.formArea {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+ul {
+  list-style: none;
+  margin-top: 20px;
+}
+
+li {
+  background-color: #f9f9f9;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: solid 1px #ccc;
+}
+
+li:hover {
+  background-color: #f0f0f0;
+}
+
+li.concluida {
+  text-decoration: line-through;
+  color: #999;
+}
+
+.action {
+  display: flex;
+  gap: 10px;
+}
+
+#mensagem {
+  color: rgb(255, 52, 52);
+  margin-top: 10px;
+  min-height: 20px;
+  display: none;
+}
+
+#mensagem .show {
+  display: block;
+}
+
+.action button {
+  padding: 5px 10px;
+  border: none;
+  background-color: #3498db;
+  color: #fff;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: .3s ease;
+}
+
+.action button:hover {
+  opacity: 0.8;
+}
+
+.action button.removerBtn {
+  background-color: #e74c3c;
+  color: #fff;
+}
+
+.action button.removerBtn:hover {
+  background-color: #c0392b;
+}
+
+.removerBtn i {
+  font-size: 16px;
+  color: white;
+}

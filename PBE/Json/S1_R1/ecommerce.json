@@ -1,0 +1,31 @@
+{
+  "idPedido": "12885485",
+  "data": "2026-04-23",
+  "cliente": {
+    "id": "15694950345",
+    "nome": "Rian Eduardo",
+    "email": "dev.rianeduardo@gmail.com",
+    "telefone": "19995072687"
+  },
+  "itens": [
+    {
+      "idItem": "5499459954",
+      "nome": "Jersey L.A Lakers",
+      "preco": 450,
+      "unidades": 1
+    },
+    {
+      "idItem": "12934",
+      "nome": "Copo Térmico",
+      "preco": 70,
+      "unidades": 1
+    },
+    {
+      "idItem": "54859221",
+      "nome": "Notebook Lenovo LOQ",
+      "preco": 4650,
+      "unidades": 1
+    }
+  ],
+  "total": 5170
+}

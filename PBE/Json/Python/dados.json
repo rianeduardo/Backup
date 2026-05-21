@@ -1,0 +1,27 @@
+[
+    {
+        "id": 1,
+        "nome": "Rian Eduardo",
+        "idade": 16
+    },
+    {
+        "id": 2,
+        "nome": "Pedro Henrique",
+        "idade": 21
+    },
+    {
+        "id": 3,
+        "nome": "Ronaldo Mendes",
+        "idade": 22
+    },
+    {
+        "id": 4,
+        "nome": "Maria Clara",
+        "idade": 17
+    },
+    {
+        "id": 5,
+        "nome": "Larissa Cristine",
+        "idade": 16
+    }
+]

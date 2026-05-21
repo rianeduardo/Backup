@@ -1,0 +1,16 @@
+{
+  "nome": "Rian Eduardo",
+  "id": "15694950345",
+  "email": "dev.rianeduardo@gmail.com",
+  "telefone": "19995072687",
+  "subscription": "Premium",
+  "endereco": {
+    "cep": "3455-401",
+    "logradouro": "Avenida Alfredo Contatto",
+    "numero": 2583,
+    "complemento": "Portão cinza",
+    "bairro": "Vila Ferrarezi",
+    "cidade": "Santa Bárbara d' Oeste",
+    "uf": "SP"
+  }
+}

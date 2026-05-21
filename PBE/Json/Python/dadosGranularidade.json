@@ -1,0 +1,30 @@
+{
+    "alunos": [
+        {
+            "nome": "Rian Eduardo",
+            "idade": 16
+        },
+        {
+            "nome": "Oioioi",
+            "idade": 2000
+        }
+    ],
+    "professores": [
+        {
+            "nome": "Cesar Perez Brandão",
+            "idade": 40
+        },
+        {
+            "nome": "Reginaldo Santos",
+            "idade": 45
+        },
+        {
+            "nome": "Diogo Takamori Barbosa",
+            "idade": 42
+        },
+        {
+            "nome": "manomano",
+            "idade": 3586924396924386
+        }
+    ]
+}
